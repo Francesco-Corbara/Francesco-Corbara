@@ -1,6 +1,6 @@
 <!-- BANNER INIZIALE -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:2a4365&height=200§ion=header&text=Tuo%20Nome&fontSize=60&fontColor=ffffff&desc=Student%20%E2%80%A2%20Developer&descAlignY=70&descSize=20" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:2a4365&height=200§ion=header&text=Tuo%20Nome&fontSize=60&fontColor=ffffff&desc=Student%20%E2%80%A2%20Developer&descAlignY=70&descSize=20" width="100%"/> 
 </p>
 
 <!-- GRAFICO PAC-MAN (Funzionerà dopo il Passo 3) -->
